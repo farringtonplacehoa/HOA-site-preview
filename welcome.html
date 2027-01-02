@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome package — Farrington Place HOA</title>
+  <meta name="description" content="Welcome package for new Farrington Place homeowners in Kettering, Ohio — dues, everyday basics, permits, map, and contacts." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Farrington Place HOA" />
+  <meta property="og:title" content="Welcome package — Farrington Place HOA" />
+  <meta property="og:description" content="Welcome package for new Farrington Place homeowners in Kettering, Ohio — dues, everyday basics, permits, map, and contacts." />
+  <meta property="og:url" content="https://farringtonplacehoa.org/welcome" />
+  <meta property="og:image" content="https://farringtonplacehoa.org/assets/farrington-place-map-web.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-site-i18n="skipToContent">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5" /><path d="M5.5 9.5V20h13V9.5" /><path d="M12 20v-5.5" /><path d="M12 14.5c2.4 0 3.8-1.4 3.8-3.6-2.4 0-3.8 1.4-3.8 3.6z" /></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-site-i18n="siteName">Farrington Place HOA</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation" data-site-aria="primaryNav">
+        <a href="index.html" class="nav-link" data-nav="home" data-site-i18n="navHome">Home</a>
+        <a href="welcome.html" class="nav-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+        <a href="annualletter.html" class="nav-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+        <a href="financials.html" class="nav-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+        <a href="documents.html" class="nav-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+        <a href="contact.html" class="nav-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <label class="sr-only" for="header-lang-select" data-site-i18n="langLabel">Language</label>
+        <select id="header-lang-select" class="site-lang-select lang-select" onchange="setSiteLanguage(this.value)">
+          <option value="en">English</option>
+          <option value="sw">Kiswahili</option>
+          <option value="rw">Ikinyarwanda</option>
+          <option value="es">Español</option>
+          <option value="zh">中文（普通话）</option>
+          <option value="fr">Français</option>
+          <option value="ar">العربية</option>
+        </select>
+
+        <a class="btn btn-primary btn-sm header-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+
+        <button type="button" id="mobile-menu-btn" class="menu-btn" onclick="toggleMobileMenu()" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open or close the menu" data-site-aria="menuToggle">
+          <svg id="menu-icon-open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg id="menu-icon-close" class="hidden" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" class="mobile-nav hidden" aria-label="Main navigation" data-site-aria="primaryNav">
+      <a class="btn btn-primary mobile-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+      <a href="index.html" class="nav-mobile-link" data-nav="home" data-site-i18n="navHome">Home</a>
+      <a href="welcome.html" class="nav-mobile-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+      <a href="annualletter.html" class="nav-mobile-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+      <a href="financials.html" class="nav-mobile-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+      <a href="documents.html" class="nav-mobile-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+      <a href="contact.html" class="nav-mobile-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="wrap welcome-wrap">
+      <article class="welcome-sheet">
+        <header class="welcome-masthead">
+          <p class="eyebrow" data-i18n="eyebrow">Welcome Package</p>
+          <h1 id="welcome-title" class="welcome-title" data-i18n="title">Farrington Place HOA Welcome Package</h1>
+        </header>
+
+        <section class="welcome-section" id="welcome-letter" aria-labelledby="welcome-letter-heading">
+          <h2 id="welcome-letter-heading" data-i18n="letterHeading">Welcome Letter</h2>
+          <p id="welcome-greeting" class="welcome-greeting"></p>
+          <div id="welcome-letter-body" class="welcome-prose"></div>
+          <h3 data-i18n="duesHeading">Dues</h3>
+          <ul id="welcome-dues" class="welcome-bullets"></ul>
+          <h3 data-i18n="permitsHeading">Exterior changes and permits</h3>
+          <p id="welcome-permits"></p>
+          <h3 data-i18n="stayHeading">Stay in touch</h3>
+          <ul id="welcome-stay" class="welcome-bullets"></ul>
+          <div class="welcome-signoff">
+            <p id="welcome-closing"></p>
+            <p id="welcome-sincerely" class="welcome-sincerely"></p>
+            <p id="welcome-signoff" class="welcome-signature"></p>
+          </div>
+        </section>
+
+        <section class="welcome-section" id="welcome-top" aria-labelledby="welcome-top-heading">
+          <h2 id="welcome-top-heading" data-i18n="topHeading">Top Things to Know</h2>
+          <ol id="welcome-top-list" class="welcome-numbered"></ol>
+        </section>
+
+        <section class="welcome-section" id="welcome-basics" aria-labelledby="welcome-basics-heading">
+          <h2 id="welcome-basics-heading" data-i18n="basicsHeading">Everyday basics</h2>
+          <ul id="welcome-basics-list" class="welcome-bullets"></ul>
+        </section>
+
+        <section class="welcome-section" id="welcome-neighborhood" aria-labelledby="welcome-neighborhood-heading">
+          <h2 id="welcome-neighborhood-heading" data-i18n="neighborhoodHeading">The Neighborhood</h2>
+          <figure class="welcome-map">
+            <a class="welcome-map-link" href="assets/farrington-place-map-web.png" target="_blank" rel="noopener noreferrer">
+              <picture>
+                <source srcset="assets/farrington-place-map.svg" type="image/svg+xml" />
+                <img id="welcome-map-img" src="assets/farrington-place-map-web.png" width="3281" height="1765" decoding="async" alt="Map of Farrington Place showing 113 home lots on Farrington Drive, Glenn Abbey Drive, and Dunwoody Court, plus two common areas." />
+              </picture>
+            </a>
+            <figcaption>
+              <span id="welcome-map-caption"></span>
+              <a class="map-enlarge" href="assets/farrington-place-map-web.png" target="_blank" rel="noopener noreferrer" data-i18n="mapEnlarge">View larger map</a>
+            </figcaption>
+          </figure>
+          <div id="welcome-neighborhood-body" class="welcome-prose"></div>
+          <p id="welcome-map-credit" class="welcome-credit"></p>
+        </section>
+
+        <section class="welcome-section" id="welcome-contacts" aria-labelledby="welcome-contacts-heading">
+          <h2 id="welcome-contacts-heading" data-i18n="contactsHeading">Contacts and How to Pay</h2>
+          <div class="welcome-contact-grid">
+            <div class="welcome-contact-block">
+              <h3 data-i18n="boardHeading">Board</h3>
+              <table class="welcome-board-table">
+                <thead>
+                  <tr><th data-i18n="boardName">Name</th><th data-i18n="boardRole">Role</th></tr>
+                </thead>
+                <tbody id="welcome-board-body"></tbody>
+              </table>
+            </div>
+            <div class="welcome-contact-block">
+              <h3 data-i18n="addressHeading">HOA mailing address</h3>
+              <address class="mail-address ltr-content" dir="ltr">
+                <span data-hoa-text="mailingAddress.org">Farrington Place HOA</span><br />
+                <span data-hoa-text="mailingAddress.line1">PO Box 20506</span><br />
+                <span data-hoa-text="mailingAddress.line2">USPS Dabel Branch, 1490 Forrer Blvd</span><br />
+                <span data-hoa-text="mailingAddress.cityStateZip">Dayton, OH 45420-9998</span>
+              </address>
+              <h3 class="welcome-subhead" data-i18n="emailHeading">Email</h3>
+              <p><a class="ltr-content" href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto" data-hoa-text="email">farringtonplacehoa@gmail.com</a></p>
+            </div>
+          </div>
+          <h3 class="welcome-subhead" data-i18n="payHeading">Ways to pay dues</h3>
+          <ul id="welcome-pay-methods" class="welcome-bullets"></ul>
+          <p class="welcome-note" id="welcome-fee-note"></p>
+          <p class="welcome-note" data-site-i18n="nextYearNote">The next budget and dues letter are coming. This page will be updated when they are ready.</p>
+          <p class="welcome-note" data-site-i18n="paymentAddressNote">Please include your house address with your payment so we can credit it to your home.</p>
+        </section>
+
+        <section class="welcome-downloads no-print" aria-labelledby="welcome-download-heading">
+          <h2 id="welcome-download-heading" data-i18n="downloadHeading">Download this Welcome Package</h2>
+          <ul class="download-links">
+            <li><a href="assets/welcome/farrington-place-welcome-en.pdf" lang="en" hreflang="en" download>English (PDF)</a></li>
+            <li><a href="assets/welcome/farrington-place-welcome-es.pdf" lang="es" hreflang="es" download>Español (PDF)</a></li>
+            <li><a href="assets/welcome/farrington-place-welcome-fr.pdf" lang="fr" hreflang="fr" download>Français (PDF)</a></li>
+            <li><a href="assets/welcome/farrington-place-welcome-sw.pdf" lang="sw" hreflang="sw" download>Kiswahili (PDF)</a></li>
+            <li><a href="assets/welcome/farrington-place-welcome-rw.pdf" lang="rw" hreflang="rw" download>Ikinyarwanda (PDF)</a></li>
+            <li><a href="assets/welcome/farrington-place-welcome-zh.pdf" lang="zh" hreflang="zh" download>中文（普通话）(PDF)</a></li>
+            <li><a href="assets/welcome/farrington-place-welcome-ar.pdf" lang="ar" hreflang="ar" download>العربية <span class="pdf-tag" dir="ltr">(PDF)</span></a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-name" data-site-i18n="siteName">Farrington Place HOA</p>
+          <a class="footer-mail ltr-content" href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto" data-hoa-text="email">farringtonplacehoa@gmail.com</a>
+        </div>
+        <nav class="footer-nav">
+          <a href="index.html" data-site-i18n="navHome">Home</a>
+          <a href="welcome.html" data-site-i18n="navWelcome">Welcome</a>
+          <a href="annualletter.html" data-site-i18n="navLetter">Dues letter</a>
+          <a href="financials.html" data-site-i18n="navFinancials">Financials</a>
+          <a href="documents.html" data-site-i18n="navDocuments">Community info</a>
+          <a href="contact.html" data-site-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-note">
+          <span data-site-i18n="translationNotice">Some text on this site is translated by computer. Please tell us if a translation looks wrong.</span>
+          <a href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto-translation" data-site-i18n="translationFeedback">Report a translation problem</a>
+        </p>
+        <p class="footer-copy">&copy; <span id="current-year"></span> <span data-site-i18n="footerRights">Farrington Place Homeowners Association</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/translations/en.js"></script>
+  <script src="assets/translations/sw.js"></script>
+  <script src="assets/translations/rw.js"></script>
+  <script src="assets/translations/es.js"></script>
+  <script src="assets/translations/zh.js"></script>
+  <script src="assets/translations/fr.js"></script>
+  <script src="assets/translations/ar.js"></script>
+  <script src="assets/translations.js"></script>
+  <script src="assets/site.js"></script>
+  <script>
+    const cfg = window.HOA_CONFIG;
+    const pageTranslations = Object.fromEntries(
+      Object.entries(window.HOA_TRANSLATIONS).map(([lang, catalog]) => [lang, catalog.welcome])
+    );
+
+    function formatUsd(amount, localeCode) {
+      return new Intl.NumberFormat(localeCode, {
+        style: 'currency',
+        currency: 'USD',
+        maximumFractionDigits: 0
+      }).format(amount);
+    }
+
+    window.applyPageTranslations = function (lang) {
+      const locale = window.HOA_TRANSLATIONS[lang];
+      const shared = locale.shared;
+      const feeNote = window.getHoaMessengerFeeNote(cfg, shared, locale);
+      const dueDates = window.getHoaDuesDates(cfg);
+      const amount = formatUsd(cfg.dues.amountUsd, locale.locale);
+      const lateFee = formatUsd(cfg.dues.lateFeeUsd, locale.locale);
+      const values = {
+        amount,
+        lateFee,
+        year: new Intl.NumberFormat(locale.locale, { useGrouping: false }).format(cfg.dues.year),
+        dueMonthDay: window.formatHoaMonthDay(dueDates.dueDateISO, locale),
+        lateFeeMonth: locale.monthNames[cfg.dues.lateFeeAfterMonth - 1] || '',
+        parcels: new Intl.NumberFormat(locale.locale, { useGrouping: false }).format(cfg.parcels),
+        email: cfg.email,
+        address: cfg.mailingAddress.singleLine,
+        signupUrl: cfg.links.signup,
+        payUrl: cfg.links.pay,
+        cityConstructionUrl: cfg.links.cityConstruction,
+        cityGuidesUrl: cfg.links.cityGuides,
+        cityPhone: cfg.city.phone,
+        cityEmail: cfg.city.email
+      };
+      const t = window.interpolateSiteText({ ...pageTranslations[lang] }, values);
+      document.title = t.pageTitle;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+
+      document.getElementById('welcome-greeting').textContent = t.greeting;
+      document.getElementById('welcome-letter-body').innerHTML = t.letterParagraphs.map((p) => `<p>${p}</p>`).join('');
+      document.getElementById('welcome-dues').innerHTML = t.duesBullets.map((item) => `<li>${item}</li>`).join('');
+      document.getElementById('welcome-permits').innerHTML = t.permitsText;
+      document.getElementById('welcome-stay').innerHTML = t.stayBullets.map((item) => `<li>${item}</li>`).join('');
+      document.getElementById('welcome-closing').textContent = t.closing;
+      document.getElementById('welcome-sincerely').textContent = t.sincerely;
+      document.getElementById('welcome-signoff').textContent = t.signoff;
+
+      document.getElementById('welcome-top-list').innerHTML = t.topItems.map((item) => `<li>${item}</li>`).join('');
+      document.getElementById('welcome-basics-list').innerHTML = t.basicsItems.map((item) => `<li>${item}</li>`).join('');
+
+      const mapImg = document.getElementById('welcome-map-img');
+      if (mapImg) mapImg.alt = t.mapAlt;
+      document.getElementById('welcome-map-caption').textContent = t.mapCaption;
+      document.getElementById('welcome-neighborhood-body').innerHTML = t.neighborhoodParagraphs.map((p) => `<p>${p}</p>`).join('');
+      document.getElementById('welcome-map-credit').textContent = t.mapCredit;
+
+      const members = Array.isArray(cfg.leadership.members) ? cfg.leadership.members : [];
+      document.getElementById('welcome-board-body').innerHTML = members.map((member) => `
+        <tr>
+          <td class="ltr-content">${member.name}</td>
+          <td>${t.roles && t.roles[member.roleKey] ? t.roles[member.roleKey] : ''}</td>
+        </tr>`).join('');
+      document.getElementById('welcome-pay-methods').innerHTML = window.getHoaPaymentMethods(cfg)
+        .filter((method) => t.payMethods && t.payMethods[method])
+        .map((method) => `<li>${t.payMethods[method]}</li>`)
+        .join('');
+      const feeNoteEl = document.getElementById('welcome-fee-note');
+      if (feeNoteEl) feeNoteEl.textContent = feeNote;
+    };
+  </script>
+</body>
+</html>

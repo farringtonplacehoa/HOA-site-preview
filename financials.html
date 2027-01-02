@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financials — Farrington Place HOA</title>
+  <meta name="description" content="Yearly financials for Farrington Place HOA in Kettering, Ohio — money in, money out, and how many homes paid in full." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Farrington Place HOA" />
+  <meta property="og:title" content="Financials — Farrington Place HOA" />
+  <meta property="og:description" content="Yearly financials for Farrington Place HOA in Kettering, Ohio — money in, money out, and how many homes paid in full." />
+  <meta property="og:url" content="https://farringtonplacehoa.org/financials" />
+  <meta property="og:image" content="https://farringtonplacehoa.org/assets/farrington-place-map-web.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-site-i18n="skipToContent">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5" /><path d="M5.5 9.5V20h13V9.5" /><path d="M12 20v-5.5" /><path d="M12 14.5c2.4 0 3.8-1.4 3.8-3.6-2.4 0-3.8 1.4-3.8 3.6z" /></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-site-i18n="siteName">Farrington Place HOA</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation" data-site-aria="primaryNav">
+        <a href="index.html" class="nav-link" data-nav="home" data-site-i18n="navHome">Home</a>
+        <a href="welcome.html" class="nav-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+        <a href="annualletter.html" class="nav-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+        <a href="financials.html" class="nav-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+        <a href="documents.html" class="nav-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+        <a href="contact.html" class="nav-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <label class="sr-only" for="header-lang-select" data-site-i18n="langLabel">Language</label>
+        <select id="header-lang-select" class="site-lang-select lang-select" onchange="setSiteLanguage(this.value)">
+          <option value="en">English</option>
+          <option value="sw">Kiswahili</option>
+          <option value="rw">Ikinyarwanda</option>
+          <option value="es">Español</option>
+          <option value="zh">中文（普通话）</option>
+          <option value="fr">Français</option>
+          <option value="ar">العربية</option>
+        </select>
+
+        <a class="btn btn-primary btn-sm header-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+
+        <button type="button" id="mobile-menu-btn" class="menu-btn" onclick="toggleMobileMenu()" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open or close the menu" data-site-aria="menuToggle">
+          <svg id="menu-icon-open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg id="menu-icon-close" class="hidden" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" class="mobile-nav hidden" aria-label="Main navigation" data-site-aria="primaryNav">
+      <a class="btn btn-primary mobile-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+      <a href="index.html" class="nav-mobile-link" data-nav="home" data-site-i18n="navHome">Home</a>
+      <a href="welcome.html" class="nav-mobile-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+      <a href="annualletter.html" class="nav-mobile-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+      <a href="financials.html" class="nav-mobile-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+      <a href="documents.html" class="nav-mobile-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+      <a href="contact.html" class="nav-mobile-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="wrap stack">
+      <header class="page-head">
+        <p class="eyebrow" data-i18n="eyebrow">Yearly summary</p>
+        <h1 class="display" data-i18n="title">Where the dues go</h1>
+        <p class="lede" data-i18n="intro">A simple summary of money in and money out for each year. All amounts are in US dollars.</p>
+        <p class="page-note" data-site-i18n="nextYearNote">The next budget and dues letter are coming. This page will be updated when they are ready.</p>
+        <p class="page-note" data-i18n="sourceNote">Figures come from the board's yearly records. Questions? Email farringtonplacehoa@gmail.com.</p>
+      </header>
+
+      <div id="financials-fallback" class="hidden card">
+        <p class="card-text" data-i18n="fallback">The financial data cannot load right now. Check back later or email farringtonplacehoa@gmail.com.</p>
+      </div>
+
+      <nav id="year-jump" class="year-jump" aria-label="Jump to a year"></nav>
+      <div id="financials-years" class="stack-tight"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-name" data-site-i18n="siteName">Farrington Place HOA</p>
+          <a class="footer-mail ltr-content" href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto" data-hoa-text="email">farringtonplacehoa@gmail.com</a>
+        </div>
+        <nav class="footer-nav">
+          <a href="index.html" data-site-i18n="navHome">Home</a>
+          <a href="welcome.html" data-site-i18n="navWelcome">Welcome</a>
+          <a href="annualletter.html" data-site-i18n="navLetter">Dues letter</a>
+          <a href="financials.html" data-site-i18n="navFinancials">Financials</a>
+          <a href="documents.html" data-site-i18n="navDocuments">Community info</a>
+          <a href="contact.html" data-site-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-note">
+          <span data-site-i18n="translationNotice">Some text on this site is translated by computer. Please tell us if a translation looks wrong.</span>
+          <a href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto-translation" data-site-i18n="translationFeedback">Report a translation problem</a>
+        </p>
+        <p class="footer-copy">&copy; <span id="current-year"></span> <span data-site-i18n="footerRights">Farrington Place Homeowners Association</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/translations/en.js"></script>
+  <script src="assets/translations/sw.js"></script>
+  <script src="assets/translations/rw.js"></script>
+  <script src="assets/translations/es.js"></script>
+  <script src="assets/translations/zh.js"></script>
+  <script src="assets/translations/fr.js"></script>
+  <script src="assets/translations/ar.js"></script>
+  <script src="assets/translations.js"></script>
+  <!-- Public financials data, written by apps-script/financials-export.gs. It is a JS file that sets window.HOA_FINANCIALS = {...}; -->
+  <script src="assets/financials.json"></script>
+  <script src="assets/site.js"></script>
+  <script>
+    const cfg = window.HOA_CONFIG;
+    const pageTranslations = Object.fromEntries(
+      Object.entries(window.HOA_TRANSLATIONS).map(([lang, catalog]) => [lang, catalog.financials])
+    );
+
+    const COMMON_AREA_CATEGORIES = new Set(['Fertilization', 'Mowing', 'Insurance']);
+
+    function formatUsd(amount, localeCode) {
+      return new Intl.NumberFormat(localeCode, {
+        style: 'currency',
+        currency: 'USD',
+        maximumFractionDigits: 0
+      }).format(amount);
+    }
+
+    function escapeHtml(text) {
+      return String(text).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    }
+
+    function toNumber(value) {
+      return typeof value === 'number' && Number.isFinite(value) ? value : null;
+    }
+
+    function sumCategoryAmounts(categories, predicate) {
+      let sum = 0;
+      let found = false;
+      categories.forEach((cat) => {
+        const name = cat.name === undefined || cat.name === null ? '' : String(cat.name).trim();
+        if (!predicate(name)) return;
+        const amount = toNumber(cat.amount);
+        if (amount === null) return;
+        sum += amount;
+        found = true;
+      });
+      return found ? sum : null;
+    }
+
+    function formatAmount(amount, localeCode) {
+      const value = toNumber(amount);
+      return value === null ? '—' : formatUsd(value, localeCode);
+    }
+
+    function getYearAnchor(year, index) {
+      const hasYear = year.year !== undefined && year.year !== null && String(year.year).trim() !== '';
+      return hasYear ? year.year : `y${index + 1}`;
+    }
+
+    function renderYear(year, t, localeCode, index) {
+      const anchor = getYearAnchor(year, index);
+      const label = escapeHtml(year.as_of || year.year || anchor);
+      const total = toNumber(year.total_expenses) || 0;
+      const categories = Array.isArray(year.expense_categories)
+        ? year.expense_categories.filter((cat) => cat && typeof cat === 'object')
+        : [];
+      const commonAreaAmount = sumCategoryAmounts(categories, (name) => COMMON_AREA_CATEGORIES.has(name));
+      const otherAmount = sumCategoryAmounts(categories, (name) => !COMMON_AREA_CATEGORIES.has(name));
+      const commonAreaLabel = (t.categories && t.categories.commonArea) || 'Common Area Expenses';
+      const otherLabel = (t.categories && t.categories.misc) || 'Other';
+      const rows = [
+        { name: commonAreaLabel, amount: commonAreaAmount },
+        { name: otherLabel, amount: otherAmount }
+      ].map((row) => {
+        const amount = row.amount;
+        const isZero = amount === null || amount === 0;
+        const pct = isZero || total <= 0 ? 0 : Math.max(2, Math.round((amount / total) * 100));
+        return `
+          <li class="expense-row${isZero ? ' is-zero' : ''}">
+            <div class="expense-line">
+              <span class="expense-name">${escapeHtml(row.name)}</span>
+              <span class="expense-amount">${formatAmount(amount, localeCode)}</span>
+            </div>
+            <div class="expense-bar" aria-hidden="true"><span style="width:${pct}%"></span></div>
+          </li>`;
+      }).join('');
+      const categorySum = (commonAreaAmount || 0) + (otherAmount || 0);
+      const roundingNote = total > 0 && categorySum !== total && t.roundingNote
+        ? `<p class="year-note rounding-note">${escapeHtml(t.roundingNote)}</p>`
+        : '';
+      const paidCount = toNumber(year.houses_paid_in_full);
+      // The {billed} placeholder shows the share of all parcels in the neighborhood.
+      const parcelCount = toNumber(cfg.parcels);
+      const paid = paidCount !== null && parcelCount !== null
+        ? window.interpolateSiteText(t.paidInFull, { paid: paidCount, billed: parcelCount })
+        : '';
+      const net = toNumber(year.net);
+      const netClass = net !== null && net < 0 ? ' is-neg' : '';
+      return `
+        <article class="year-card" id="year-${escapeHtml(anchor)}">
+          <header class="year-head">
+            <div>
+              <h2 class="year-title">${label}</h2>
+              ${paid ? `<p class="year-paid">${escapeHtml(paid)}</p>` : ''}
+            </div>
+          </header>
+          <dl class="stat-grid">
+            <div class="stat">
+              <dt class="stat-label">${escapeHtml(t.income)}</dt>
+              <dd class="stat-value">${formatAmount(year.total_income, localeCode)}</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">${escapeHtml(t.totalExpenses)}</dt>
+              <dd class="stat-value">${formatAmount(year.total_expenses, localeCode)}</dd>
+            </div>
+            <div class="stat is-net${netClass}">
+              <dt class="stat-label">${escapeHtml(t.net)}</dt>
+              <dd class="stat-value">${formatAmount(year.net, localeCode)}</dd>
+              <dd class="stat-hint">${escapeHtml(t.netHint)}</dd>
+            </div>
+          </dl>
+          <h3 class="section-label">${escapeHtml(t.expensesHeading)}</h3>
+          <ul class="expense-list">${rows}</ul>
+          ${roundingNote}
+          <div class="year-total"><span>${escapeHtml(t.totalExpenses)}</span><span>${formatAmount(year.total_expenses, localeCode)}</span></div>
+        </article>`;
+    }
+
+    window.applyPageTranslations = function (lang) {
+      const locale = window.HOA_TRANSLATIONS[lang];
+      const t = window.interpolateSiteText({ ...pageTranslations[lang] }, { email: cfg.email });
+      document.title = t.pageTitle;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) {
+          if (key === 'sourceNote' || key === 'fallback') el.innerHTML = t[key];
+          else el.textContent = t[key];
+        }
+      });
+
+      const jump = document.getElementById('year-jump');
+      const container = document.getElementById('financials-years');
+      const fallback = document.getElementById('financials-fallback');
+      if (jump) jump.setAttribute('aria-label', t.yearJumpLabel);
+      const data = window.HOA_FINANCIALS;
+      const years = data && Array.isArray(data.years)
+        ? data.years.filter((year) => year && typeof year === 'object')
+        : [];
+      if (years.length === 0) {
+        fallback.classList.remove('hidden');
+        container.innerHTML = '';
+        if (jump) jump.innerHTML = '';
+        return;
+      }
+      try {
+        fallback.classList.add('hidden');
+        if (jump) {
+          jump.innerHTML = years.map((year, index) => {
+            const anchor = getYearAnchor(year, index);
+            const chipLabel = year.year !== undefined && year.year !== null ? year.year : (year.as_of || '—');
+            return `<a class="year-chip" href="#year-${escapeHtml(anchor)}">${escapeHtml(chipLabel)}</a>`;
+          }).join('');
+        }
+        container.innerHTML = years.map((year, index) => renderYear(year, t, locale.locale, index)).join('');
+      } catch (err) {
+        fallback.classList.remove('hidden');
+        container.innerHTML = '';
+        if (jump) jump.innerHTML = '';
+      }
+    };
+  </script>
+</body>
+</html>

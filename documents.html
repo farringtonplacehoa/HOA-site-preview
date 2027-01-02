@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community info — Farrington Place HOA</title>
+  <meta name="description" content="Community info for Farrington Place HOA — covenants, plat, dues, selling/title company requests, and city permit links." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Farrington Place HOA" />
+  <meta property="og:title" content="Community info — Farrington Place HOA" />
+  <meta property="og:description" content="Community info for Farrington Place HOA — covenants, plat, dues, selling/title company requests, and city permit links." />
+  <meta property="og:url" content="https://farringtonplacehoa.org/documents" />
+  <meta property="og:image" content="https://farringtonplacehoa.org/assets/farrington-place-map-web.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-site-i18n="skipToContent">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5" /><path d="M5.5 9.5V20h13V9.5" /><path d="M12 20v-5.5" /><path d="M12 14.5c2.4 0 3.8-1.4 3.8-3.6-2.4 0-3.8 1.4-3.8 3.6z" /></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-site-i18n="siteName">Farrington Place HOA</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation" data-site-aria="primaryNav">
+        <a href="index.html" class="nav-link" data-nav="home" data-site-i18n="navHome">Home</a>
+        <a href="welcome.html" class="nav-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+        <a href="annualletter.html" class="nav-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+        <a href="financials.html" class="nav-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+        <a href="documents.html" class="nav-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+        <a href="contact.html" class="nav-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <label class="sr-only" for="header-lang-select" data-site-i18n="langLabel">Language</label>
+        <select id="header-lang-select" class="site-lang-select lang-select" onchange="setSiteLanguage(this.value)">
+          <option value="en">English</option>
+          <option value="sw">Kiswahili</option>
+          <option value="rw">Ikinyarwanda</option>
+          <option value="es">Español</option>
+          <option value="zh">中文（普通话）</option>
+          <option value="fr">Français</option>
+          <option value="ar">العربية</option>
+        </select>
+
+        <a class="btn btn-primary btn-sm header-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+
+        <button type="button" id="mobile-menu-btn" class="menu-btn" onclick="toggleMobileMenu()" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open or close the menu" data-site-aria="menuToggle">
+          <svg id="menu-icon-open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg id="menu-icon-close" class="hidden" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" class="mobile-nav hidden" aria-label="Main navigation" data-site-aria="primaryNav">
+      <a class="btn btn-primary mobile-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+      <a href="index.html" class="nav-mobile-link" data-nav="home" data-site-i18n="navHome">Home</a>
+      <a href="welcome.html" class="nav-mobile-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+      <a href="annualletter.html" class="nav-mobile-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+      <a href="financials.html" class="nav-mobile-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+      <a href="documents.html" class="nav-mobile-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+      <a href="contact.html" class="nav-mobile-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="wrap stack">
+      <header class="page-head">
+        <p class="eyebrow" data-i18n="eyebrow">Notices &amp; records</p>
+        <h1 class="display" data-i18n="title">Community info</h1>
+        <p class="lede" data-i18n="pageSub">Notices, payment details, and records in one place. If you need something that is not here, email the board and ask.</p>
+      </header>
+
+      <div class="docs-grid" id="documents-grid"></div>
+
+      <div class="info-foot">
+        <p data-i18n="contactPrompt">Need something else? Email the board.</p>
+        <a class="btn btn-primary btn-arrow" href="contact.html" data-i18n="contactBtn">Email the board</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-name" data-site-i18n="siteName">Farrington Place HOA</p>
+          <a class="footer-mail ltr-content" href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto" data-hoa-text="email">farringtonplacehoa@gmail.com</a>
+        </div>
+        <nav class="footer-nav">
+          <a href="index.html" data-site-i18n="navHome">Home</a>
+          <a href="welcome.html" data-site-i18n="navWelcome">Welcome</a>
+          <a href="annualletter.html" data-site-i18n="navLetter">Dues letter</a>
+          <a href="financials.html" data-site-i18n="navFinancials">Financials</a>
+          <a href="documents.html" data-site-i18n="navDocuments">Community info</a>
+          <a href="contact.html" data-site-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-note">
+          <span data-site-i18n="translationNotice">Some text on this site is translated by computer. Please tell us if a translation looks wrong.</span>
+          <a href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto-translation" data-site-i18n="translationFeedback">Report a translation problem</a>
+        </p>
+        <p class="footer-copy">&copy; <span id="current-year"></span> <span data-site-i18n="footerRights">Farrington Place Homeowners Association</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/translations/en.js"></script>
+  <script src="assets/translations/sw.js"></script>
+  <script src="assets/translations/rw.js"></script>
+  <script src="assets/translations/es.js"></script>
+  <script src="assets/translations/zh.js"></script>
+  <script src="assets/translations/fr.js"></script>
+  <script src="assets/translations/ar.js"></script>
+  <script src="assets/translations.js"></script>
+  <script src="assets/site.js"></script>
+  <script>
+    const cfg = window.HOA_CONFIG;
+    const pageTranslations = Object.fromEntries(
+      Object.entries(window.HOA_TRANSLATIONS).map(([lang, catalog]) => [lang, catalog.documents])
+    );
+
+    window.applyPageTranslations = function (lang) {
+      const locale = window.HOA_TRANSLATIONS[lang];
+      const feeNote = window.getHoaMessengerFeeNote(cfg, locale.shared, locale);
+      const amount = new Intl.NumberFormat(locale.locale, {
+        style: 'currency',
+        currency: 'USD',
+        maximumFractionDigits: 0
+      }).format(cfg.dues.amountUsd);
+      const t = window.interpolateSiteText({ ...pageTranslations[lang] }, {
+        year: cfg.dues.year,
+        amount,
+        address: cfg.mailingAddress.singleLine,
+        payUrl: cfg.links.pay,
+        cityConstructionUrl: cfg.links.cityConstruction,
+        feeNote,
+        letterMonthYear: window.formatHoaMonthYear(cfg.annualLetter.dateISO, locale)
+      });
+      document.title = t.pageTitle;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+
+      const grid = document.getElementById('documents-grid');
+      if (!grid) return;
+      const payMethods = window.getHoaPaymentMethods(cfg);
+      const docs = t.docs.filter((doc) => !doc.method || payMethods.includes(doc.method));
+      grid.innerHTML = docs.map((doc) => {
+        const isExternal = doc.ctaType === 'external' || doc.ctaType === 'city';
+        const isPdf = doc.ctaType === 'pdf';
+        const label = doc.ctaType === 'read' ? t.readOnline : (isPdf ? t.openPdf : (doc.ctaType === 'city' ? t.cityLink : (isExternal ? t.openMessenger : t.contactBoard)));
+        const arrow = isExternal || isPdf ? '↗' : '→';
+        return `
+          <article class="doc-card">
+            <div class="doc-top">
+              <span class="chip">${doc.category}</span>
+              <span class="doc-meta">${doc.meta}</span>
+            </div>
+            <h2 class="doc-title">${doc.title}</h2>
+            <p class="doc-text">${doc.description}</p>
+            <a class="btn btn-primary doc-link" href="${doc.href}" ${isExternal || isPdf ? 'target="_blank" rel="noopener noreferrer"' : ''}>
+              <span>${label}</span>
+              <span class="arrow" aria-hidden="true">${arrow}</span>
+            </a>
+          </article>`;
+      }).join('');
+    };
+  </script>
+</body>
+</html>

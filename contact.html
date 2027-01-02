@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Farrington Place HOA</title>
+  <meta name="description" content="Contact the Farrington Place HOA board in Kettering, Ohio — email, mailing address, dues payment, and selling/title company requests." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Farrington Place HOA" />
+  <meta property="og:title" content="Contact — Farrington Place HOA" />
+  <meta property="og:description" content="Contact the Farrington Place HOA board in Kettering, Ohio — email, mailing address, dues payment, and selling/title company requests." />
+  <meta property="og:url" content="https://farringtonplacehoa.org/contact" />
+  <meta property="og:image" content="https://farringtonplacehoa.org/assets/farrington-place-map-web.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-site-i18n="skipToContent">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5" /><path d="M5.5 9.5V20h13V9.5" /><path d="M12 20v-5.5" /><path d="M12 14.5c2.4 0 3.8-1.4 3.8-3.6-2.4 0-3.8 1.4-3.8 3.6z" /></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-site-i18n="siteName">Farrington Place HOA</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation" data-site-aria="primaryNav">
+        <a href="index.html" class="nav-link" data-nav="home" data-site-i18n="navHome">Home</a>
+        <a href="welcome.html" class="nav-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+        <a href="annualletter.html" class="nav-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+        <a href="financials.html" class="nav-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+        <a href="documents.html" class="nav-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+        <a href="contact.html" class="nav-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <label class="sr-only" for="header-lang-select" data-site-i18n="langLabel">Language</label>
+        <select id="header-lang-select" class="site-lang-select lang-select" onchange="setSiteLanguage(this.value)">
+          <option value="en">English</option>
+          <option value="sw">Kiswahili</option>
+          <option value="rw">Ikinyarwanda</option>
+          <option value="es">Español</option>
+          <option value="zh">中文（普通话）</option>
+          <option value="fr">Français</option>
+          <option value="ar">العربية</option>
+        </select>
+
+        <a class="btn btn-primary btn-sm header-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+
+        <button type="button" id="mobile-menu-btn" class="menu-btn" onclick="toggleMobileMenu()" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open or close the menu" data-site-aria="menuToggle">
+          <svg id="menu-icon-open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg id="menu-icon-close" class="hidden" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" class="mobile-nav hidden" aria-label="Main navigation" data-site-aria="primaryNav">
+      <a class="btn btn-primary mobile-pay" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-site-i18n="navPay">Pay dues online</a>
+      <a href="index.html" class="nav-mobile-link" data-nav="home" data-site-i18n="navHome">Home</a>
+      <a href="welcome.html" class="nav-mobile-link" data-nav="welcome" data-site-i18n="navWelcome">Welcome</a>
+      <a href="annualletter.html" class="nav-mobile-link" data-nav="letter" data-site-i18n="navLetter">Dues letter</a>
+      <a href="financials.html" class="nav-mobile-link" data-nav="financials" data-site-i18n="navFinancials">Financials</a>
+      <a href="documents.html" class="nav-mobile-link" data-nav="documents" data-site-i18n="navDocuments">Community info</a>
+      <a href="contact.html" class="nav-mobile-link" data-nav="contact" data-site-i18n="navContact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="wrap stack">
+      <header class="page-head">
+        <p class="eyebrow" data-i18n="eyebrow">Contact</p>
+        <h1 class="display" data-i18n="title">Talk to the board</h1>
+        <p class="lede" data-i18n="sub">Questions about dues, shared spaces, or records? Send the board an email. Include your street address so we can find your home.</p>
+      </header>
+
+      <div class="contact-grid">
+        <section class="card contact-main">
+          <p class="kpi-label" data-i18n="emailLabel">Email</p>
+          <a class="email-big ltr-content" href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto" data-hoa-text="email">farringtonplacehoa@gmail.com</a>
+          <a class="btn btn-primary btn-arrow" href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto" data-i18n="emailBtn">Email the board</a>
+          <p class="contact-response" data-i18n="responseNote">This inbox is checked by a fellow community member who volunteers with the HOA. Response times may vary, but we try to reply within 24 hours.</p>
+          <div class="contact-tip">
+            <h2 data-i18n="tipTitle">Helpful details</h2>
+            <p data-i18n="tipText">Tell us your street address and what you need. If you are asking for a record, name the document or the year if you know it.</p>
+          </div>
+        </section>
+
+        <div class="contact-side">
+          <section class="card contact-card">
+            <p class="kpi-label" data-i18n="duesLabel">Pay dues</p>
+            <p class="card-text" data-i18n="duesText">Ways to pay: HOA Messenger, check, or bank bill pay or ACH. Please include your house address with your payment so we can credit it to your home.</p>
+            <p class="card-text" id="contact-fee-note"></p>
+            <p class="card-text" data-site-i18n="nextYearNote">The next budget and dues letter are coming. This page will be updated when they are ready.</p>
+            <a class="btn btn-secondary btn-arrow" href="https://app.hoamessenger.com/payment/hoa/8d1695fa-709b-4e2f-bb6c-1b1f711aa5ea" data-hoa-href="links.pay" target="_blank" rel="noopener noreferrer" data-i18n="duesBtn">Open HOA Messenger</a>
+          </section>
+
+          <section class="card contact-card">
+            <p class="kpi-label" data-i18n="titleLabel">Selling or title company</p>
+            <p class="card-text" data-i18n="titleText">Email the board with the property address to get the dues status for a parcel. Including the closing date is helpful.</p>
+          </section>
+
+          <section class="card contact-card">
+            <p class="kpi-label" data-i18n="mailLabel">Mailing address</p>
+            <p class="card-text" data-i18n="mailNote">Mail checks and letters here.</p>
+            <address class="mail-address ltr-content" dir="ltr">
+              <span data-hoa-text="mailingAddress.org">Farrington Place HOA</span><br />
+              <span data-hoa-text="mailingAddress.line1">PO Box 20506</span><br />
+              <span data-hoa-text="mailingAddress.line2">USPS Dabel Branch, 1490 Forrer Blvd</span><br />
+              <span data-hoa-text="mailingAddress.cityStateZip">Dayton, OH 45420-9998</span>
+            </address>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-name" data-site-i18n="siteName">Farrington Place HOA</p>
+          <a class="footer-mail ltr-content" href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto" data-hoa-text="email">farringtonplacehoa@gmail.com</a>
+        </div>
+        <nav class="footer-nav">
+          <a href="index.html" data-site-i18n="navHome">Home</a>
+          <a href="welcome.html" data-site-i18n="navWelcome">Welcome</a>
+          <a href="annualletter.html" data-site-i18n="navLetter">Dues letter</a>
+          <a href="financials.html" data-site-i18n="navFinancials">Financials</a>
+          <a href="documents.html" data-site-i18n="navDocuments">Community info</a>
+          <a href="contact.html" data-site-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-note">
+          <span data-site-i18n="translationNotice">Some text on this site is translated by computer. Please tell us if a translation looks wrong.</span>
+          <a href="mailto:farringtonplacehoa@gmail.com" data-hoa-href="mailto-translation" data-site-i18n="translationFeedback">Report a translation problem</a>
+        </p>
+        <p class="footer-copy">&copy; <span id="current-year"></span> <span data-site-i18n="footerRights">Farrington Place Homeowners Association</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/translations/en.js"></script>
+  <script src="assets/translations/sw.js"></script>
+  <script src="assets/translations/rw.js"></script>
+  <script src="assets/translations/es.js"></script>
+  <script src="assets/translations/zh.js"></script>
+  <script src="assets/translations/fr.js"></script>
+  <script src="assets/translations/ar.js"></script>
+  <script src="assets/translations.js"></script>
+  <script src="assets/site.js"></script>
+  <script>
+    const cfg = window.HOA_CONFIG;
+    const pageTranslations = Object.fromEntries(
+      Object.entries(window.HOA_TRANSLATIONS).map(([lang, catalog]) => [lang, catalog.contact])
+    );
+
+    window.applyPageTranslations = function (lang) {
+      const locale = window.HOA_TRANSLATIONS[lang];
+      const shared = locale.shared;
+      const feeNote = window.getHoaMessengerFeeNote(cfg, shared, locale);
+      const t = window.interpolateSiteText({ ...pageTranslations[lang] }, {
+        email: cfg.email,
+        methods: window.getHoaPaymentMethodList(cfg, shared.paymentMethodNames, locale.locale),
+        addressNote: shared.paymentAddressNote
+      });
+      document.title = t.pageTitle;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      const feeNoteEl = document.getElementById('contact-fee-note');
+      if (feeNoteEl) feeNoteEl.textContent = feeNote;
+    };
+  </script>
+</body>
+</html>
